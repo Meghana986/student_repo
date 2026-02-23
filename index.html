@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alumni Management Application</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background: #1e3d59;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background: #16324f;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .banner {
+            width: 100%;
+            height: 300px;
+            background-image: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1');
+            background-size: cover;
+            background-position: center;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        h2 {
+            color: #1e3d59;
+        }
+
+        .about img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 10px;
+        }
+
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            width: 60%;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+
+        input[type="submit"] {
+            background: #1e3d59;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        table, th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .gallery img {
+            width: 200px;
+            margin: 10px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #1e3d59;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Alumni Student Record Management Application</h1>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#register">Register</a>
+    <a href="#records">Records</a>
+    <a href="#gallery">Gallery</a>
+</nav>
+
+<div class="banner"></div>
+
+<section id="home">
+    <h2>Welcome</h2>
+    <p>This application helps manage old student (alumni) records and maintain connections.</p>
+</section>
+
+<section id="about" class="about">
+    <h2>About Alumni Network</h2>
+    <p>Our alumni network connects past students with the college and current students.</p>
+    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7" alt="Students Image">
+</section>
+
+<section id="register">
+    <h2>Alumni Registration Form</h2>
+
+    <form>
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter full name" required>
+
+        <label>USN / Roll Number:</label>
+        <input type="text" placeholder="Enter USN" required>
+
+        <label>Course:</label>
+        <select>
+            <option>BCA</option>
+            <option>BCom</option>
+            <option>BSc</option>
+        </select>
+
+        <label>Batch Year:</label>
+        <input type="text" placeholder="2022-2025">
+
+        <label>Phone Number:</label>
+        <input type="tel" placeholder="Enter phone number">
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter email">
+
+        <label>Current Job:</label>
+        <input type="text" placeholder="Enter job">
+
+        <label>Company Name:</label>
+        <input type="text" placeholder="Enter company name">
+
+        <label>Address:</label>
+        <textarea placeholder="Enter address"></textarea>
+
+        <input type="submit" value="Submit">
+    </form>
+</section>
+
+<section id="records">
+    <h2>Alumni Records</h2>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Course</th>
+            <th>Batch</th>
+            <th>Job</th>
+            <th>Company</th>
+        </tr>
+
+        <tr>
+            <td>Rahul Kumar</td>
+            <td>BCA</td>
+            <td>2022-2025</td>
+            <td>Software Developer</td>
+            <td>TCS</td>
+        </tr>
+
+        <tr>
+            <td>Priya Sharma</td>
+            <td>BCom</td>
+            <td>2021-2024</td>
+            <td>Accountant</td>
+            <td>Infosys</td>
+        </tr>
+    </table>
+</section>
+
+<section id="gallery" class="gallery">
+    <h2>Alumni Gallery</h2>
+    <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b" alt="Group Photo">
+    <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d" alt="Event Photo">
+    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" alt="Meeting Photo">
+</section>
+
+<footer>
+    <p>© 2026 Alumni Management Application | BCA Mini Project</p>
+</footer>
+
+</body>
+</html>
